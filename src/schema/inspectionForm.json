@@ -1,0 +1,13 @@
+[
+ {"name": "vehicle", "label": "Vehicle model", "type": "text", "rules": {"required": true}},
+ {"name": "owner", "label": "Owner name", "type": "text", "rules": {"required": true, "minLength": 3}},
+ {"name": "vehicleNo", "label": "Registration number", "type": "text", "placeholder": "TN23AB1234", "rules": {"required": true, "pattern": "^[A-Z]{2}[0-9]{1,2}[A-Z]{1,3}[0-9]{4}$", "message": "Use a format like TN23AB1234"}, "uppercase": true},
+ {"name": "year", "label": "Manufacture year", "type": "number", "rules": {"required": true, "min": 1990, "max": 2027}},
+ {"name": "service", "label": "Service required", "type": "select", "options": ["Denting and painting", "Car service", "AC repair", "Detailing", "Car wash"], "rules": {"required": true}},
+ {"name": "delivery", "label": "Vehicle handover", "type": "select", "options": ["Doorstep pickup", "Drop at workshop"], "rules": {"required": true}},
+ {"name": "pickupAddress", "label": "Pickup address", "type": "textarea", "showIf": {"field": "delivery", "equals": "Doorstep pickup"}, "rules": {"required": true, "minLength": 10}},
+ {"name": "technician", "label": "Technician", "type": "select", "rules": {"required": true}, "optionsKey": "technicians"},
+ {"name": "claimType", "label": "Claim type", "type": "select", "options": ["Self pay", "Insurance"], "rules": {"required": true}},
+ {"name": "claimNumber", "label": "Claim number", "type": "text", "showIf": {"field": "claimType", "equals": "Insurance"}, "rules": {"required": true}},
+ {"name": "notes", "label": "Notes", "type": "textarea", "rules": {"maxLength": 200}}
+]

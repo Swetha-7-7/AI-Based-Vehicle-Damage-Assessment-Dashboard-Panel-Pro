@@ -1,0 +1,70 @@
+﻿[
+  {
+    "id": "total",
+    "type": "kpi",
+    "title": "Total inspections",
+    "metric": "total",
+    "icon": "list",
+    "tone": "purple",
+    "hint": "Recorded assessments",
+    "visible": true
+  },
+  {
+    "id": "pending",
+    "type": "kpi",
+    "title": "Pending review",
+    "metric": "pending",
+    "icon": "clock",
+    "tone": "amber",
+    "hint": "Awaiting review",
+    "visible": true
+  },
+  {
+    "id": "severe",
+    "type": "kpi",
+    "title": "Severe damage",
+    "metric": "severe",
+    "icon": "alert",
+    "tone": "rose",
+    "hint": "Requires attention",
+    "visible": true
+  },
+  {
+    "id": "cost",
+    "type": "kpi",
+    "title": "Estimated value",
+    "metric": "cost",
+    "icon": "wallet",
+    "tone": "teal",
+    "hint": "Total repair estimates",
+    "format": "currency",
+    "visible": true
+  },
+  {
+    "id": "severity",
+    "type": "donut",
+    "title": "Damage distribution",
+    "metric": "severity",
+    "visible": true
+  },
+  {
+    "id": "trend",
+    "type": "bars",
+    "title": "Inspection activity",
+    "metric": "trend",
+    "visible": true
+  },
+  {
+    "id": "recent",
+    "type": "recent",
+    "title": "Recent inspections",
+    "visible": true
+  },
+  {
+    "id": "status",
+    "type": "donut",
+    "title": "Inspection status",
+    "metric": "status",
+    "visible": false
+  }
+]
